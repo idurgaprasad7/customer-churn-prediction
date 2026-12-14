@@ -1,0 +1,49 @@
+{
+  "models": {
+    "Logistic regression": {
+      "roc_auc": 0.846,
+      "pr_auc": 0.636
+    },
+    "Random forest": {
+      "roc_auc": 0.843,
+      "pr_auc": 0.646
+    },
+    "Gradient boosting": {
+      "roc_auc": 0.843,
+      "pr_auc": 0.651
+    }
+  },
+  "best_model": "Logistic regression",
+  "test_customers": 1761,
+  "test_churn_rate_pct": 26.5,
+  "targeting": [
+    {
+      "target_share": 0.1,
+      "customers_targeted": 176,
+      "churn_rate_in_group_pct": 74.4,
+      "share_of_churners_reached_pct": 28.1,
+      "share_of_lost_monthly_revenue_reached_pct": 31.5
+    },
+    {
+      "target_share": 0.2,
+      "customers_targeted": 352,
+      "churn_rate_in_group_pct": 67.0,
+      "share_of_churners_reached_pct": 50.5,
+      "share_of_lost_monthly_revenue_reached_pct": 55.5
+    },
+    {
+      "target_share": 0.3,
+      "customers_targeted": 528,
+      "churn_rate_in_group_pct": 58.5,
+      "share_of_churners_reached_pct": 66.2,
+      "share_of_lost_monthly_revenue_reached_pct": 70.5
+    }
+  ],
+  "top_drivers": [
+    "tenure",
+    "InternetService",
+    "Contract",
+    "MonthlyCharges",
+    "TotalCharges"
+  ]
+}

@@ -1,0 +1,4 @@
+target_share,customers_targeted,churn_rate_in_group_pct,share_of_churners_reached_pct,share_of_lost_monthly_revenue_reached_pct
+0.1,176,74.4,28.1,31.5
+0.2,352,67.0,50.5,55.5
+0.3,528,58.5,66.2,70.5

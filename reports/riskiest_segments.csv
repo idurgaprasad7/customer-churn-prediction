@@ -1,0 +1,9 @@
+Contract,InternetService,TENURE_BAND,customers,churn_rate_pct,lift,risk_rank
+Month-to-month,Fiber optic,0-6 mo,619,74.2,2.79,1
+Month-to-month,Fiber optic,7-12 mo,297,62.0,2.33,2
+Month-to-month,Fiber optic,13-24 mo,425,50.6,1.91,3
+Month-to-month,DSL,0-6 mo,495,49.5,1.87,4
+Month-to-month,Fiber optic,25-48 mo,521,43.4,1.63,5
+Month-to-month,Fiber optic,49-72 mo,266,29.3,1.1,6
+Month-to-month,No,0-6 mo,299,25.4,0.96,7
+Month-to-month,DSL,7-12 mo,195,24.6,0.93,8

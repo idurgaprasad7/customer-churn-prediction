@@ -1,0 +1,6 @@
+TENURE_BAND,customers,churn_rate_pct
+0-6 mo,1481,52.9
+7-12 mo,705,35.9
+13-24 mo,1024,28.7
+25-48 mo,1594,20.4
+49-72 mo,2239,9.5

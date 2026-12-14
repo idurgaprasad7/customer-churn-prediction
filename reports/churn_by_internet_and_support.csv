@@ -1,0 +1,6 @@
+InternetService,HAS_SUPPORT_BUNDLE,customers,churn_rate_pct
+DSL,0,788,35.4
+DSL,1,1633,11.0
+Fiber optic,0,1765,55.0
+Fiber optic,1,1331,24.5
+No,0,1526,7.4
